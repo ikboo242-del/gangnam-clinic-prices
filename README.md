@@ -1,12 +1,12 @@
 # Gangnam Clinic Prices — printed aesthetic treatment prices in Gangnam, Seoul
 
-Built 2026-11-30 from the Gangnam Clinic Guide price store (https://gangnamclinicguide.com/how-we-check-prices.html).
+Built 2026-12-01 from the Gangnam Clinic Guide price store (https://gangnamclinicguide.com/how-we-check-prices.html).
 
-> Released 2026-11-16. Rebuilt daily from the source store; last built 2026-11-30.
+> Released 2026-11-16. Rebuilt daily from the source store; last built 2026-12-01.
 
 ## What this is
 
-658 price rows from 81 clinics, mostly in Gangnam-gu and Seocho-gu; branches elsewhere in Seoul that the store also tracks (e.g. Hongdae, Mokdong, Jamsil) are included and labelled in `district`. Procedures covered:
+650 price rows from 81 clinics, mostly in Gangnam-gu and Seocho-gu; branches elsewhere in Seoul that the store also tracks (e.g. Hongdae, Mokdong, Jamsil) are included and labelled in `district`. Procedures covered:
 botox, filler, hair_removal, inmode, laser_toning, lip_filler, onda, onda_body, other, package, rejuran, sculptra, shurink, skin_booster, sofwave, thermage, thread, ultherapy.
 
 Every row is a price **as printed on the clinic's own website**, copied as text by our price monitor. Nothing here is a quote,
@@ -34,7 +34,7 @@ Last-checked dates in this file run from 2026-09-17 to 2026-11-30.
 | price_type | `published` (list price) or `promotional` (event price, usually with conditions) |
 | vat | `excluded`, `included` or `unknown` as stated by the clinic |
 | source_url | The clinic page the price was read from |
-| archived_copy_url | Wayback Machine copy of the source page, where one exists (550 rows) |
+| archived_copy_url | Wayback Machine copy of the source page, where one exists (549 rows) |
 | first_seen | First day our monitor read this price |
 | last_checked | Last day the price was read on the source page |
 
@@ -68,17 +68,28 @@ Corrections: https://gangnamclinicguide.com/contact.html
 
 ### Monthly price snapshots
 - https://gangnamclinicguide.com/botox-prices-gangnam-2026-11.html
+- https://gangnamclinicguide.com/botox-prices-gangnam-2026-12.html
 - https://gangnamclinicguide.com/filler-prices-gangnam-2026-11.html
+- https://gangnamclinicguide.com/filler-prices-gangnam-2026-12.html
 - https://gangnamclinicguide.com/gangnam-monthly-prices.html
 - https://gangnamclinicguide.com/gangnam-price-changes-2026-11.html
+- https://gangnamclinicguide.com/gangnam-price-changes-2026-12.html
 - https://gangnamclinicguide.com/laser-hair-removal-prices-gangnam-2026-11.html
+- https://gangnamclinicguide.com/laser-hair-removal-prices-gangnam-2026-12.html
 - https://gangnamclinicguide.com/laser-toning-prices-gangnam-2026-11.html
+- https://gangnamclinicguide.com/laser-toning-prices-gangnam-2026-12.html
 - https://gangnamclinicguide.com/onda-prices-gangnam-2026-11.html
+- https://gangnamclinicguide.com/onda-prices-gangnam-2026-12.html
 - https://gangnamclinicguide.com/rejuran-prices-gangnam-2026-11.html
+- https://gangnamclinicguide.com/rejuran-prices-gangnam-2026-12.html
 - https://gangnamclinicguide.com/shurink-prices-gangnam-2026-11.html
+- https://gangnamclinicguide.com/shurink-prices-gangnam-2026-12.html
 - https://gangnamclinicguide.com/thermage-prices-gangnam-2026-11.html
+- https://gangnamclinicguide.com/thermage-prices-gangnam-2026-12.html
 - https://gangnamclinicguide.com/thread-lift-prices-gangnam-2026-11.html
+- https://gangnamclinicguide.com/thread-lift-prices-gangnam-2026-12.html
 - https://gangnamclinicguide.com/ultherapy-prices-gangnam-2026-11.html
+- https://gangnamclinicguide.com/ultherapy-prices-gangnam-2026-12.html
 
 ### Clinics with English-speaking staff, with prices
 - https://gangnamclinicguide.com/english-speaking-botox-clinics-seoul.html
