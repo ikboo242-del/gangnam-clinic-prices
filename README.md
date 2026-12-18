@@ -1,18 +1,18 @@
 # Gangnam Clinic Prices — printed aesthetic treatment prices in Gangnam, Seoul
 
-Built 2026-12-17 from the Gangnam Clinic Guide price store (https://gangnamclinicguide.com/how-we-check-prices.html).
+Built 2026-12-18 from the Gangnam Clinic Guide price store (https://gangnamclinicguide.com/how-we-check-prices.html).
 
-> Released 2026-11-16. Rebuilt daily from the source store; last built 2026-12-17.
+> Released 2026-11-16. Rebuilt daily from the source store; last built 2026-12-18.
 
 ## What this is
 
-997 price rows from 94 clinics, mostly in Gangnam-gu and Seocho-gu; branches elsewhere in Seoul that the store also tracks (e.g. Hongdae, Mokdong, Jamsil) are included and labelled in `district`. Procedures covered:
+995 price rows from 93 clinics, mostly in Gangnam-gu and Seocho-gu; branches elsewhere in Seoul that the store also tracks (e.g. Hongdae, Mokdong, Jamsil) are included and labelled in `district`. Procedures covered:
 botox, density, filler, hair_removal, hip_filler, inmode, laser_toning, lip_filler, onda, onda_body, other, package, rejuran, sculptra, shurink, skin_booster, sofwave, thermage, thread, ultherapy.
 
 Every row is a price **as printed on the clinic's own website**, copied as text by our price monitor. Nothing here is a quote,
 an average, a recommendation or a ranking. Rows are sorted by procedure, spec, price and name — not by quality.
 
-Last-checked dates in this file run from 2026-09-17 to 2026-12-17.
+Last-checked dates in this file run from 2026-09-17 to 2026-12-18.
 
 ## Files
 
@@ -34,7 +34,7 @@ Last-checked dates in this file run from 2026-09-17 to 2026-12-17.
 | price_type | `published` (list price) or `promotional` (event price, usually with conditions) |
 | vat | `excluded`, `included` or `unknown` as stated by the clinic |
 | source_url | The clinic page the price was read from |
-| archived_copy_url | Wayback Machine copy of the source page, where one exists (602 rows) |
+| archived_copy_url | Wayback Machine copy of the source page, where one exists (600 rows) |
 | first_seen | First day our monitor read this price |
 | last_checked | Last day the price was read on the source page |
 
